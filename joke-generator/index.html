@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 Random Joke Generator - Get Your Daily Laugh!</title>
+    <link rel="stylesheet" href="joke-styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="container">
+        <div class="header">
+            <h1>😂 Random Joke Generator</h1>
+            <p>Get a new joke every time you click! Press Enter or click the button.</p>
+        </div>
+
+        <!-- Main Card -->
+        <div class="card">
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="category-btn active" data-category="any">🎯 Any</button>
+                <button class="category-btn" data-category="general">👨‍💼 General</button>
+                <button class="category-btn" data-category="knock-knock">🚪 Knock-Knock</button>
+                <button class="category-btn" data-category="programming">💻 Programming</button>
+            </div>
+
+            <!-- Joke Display -->
+            <div class="joke-container" style="position: relative;">
+                <div id="loading" class="loading">
+                    <div class="spinner"></div>
+                    <div class="loading-text">Loading joke...</div>
+                </div>
+                <p id="jokeText" class="joke-text">Click "Get Joke" to see a random joke! 🎉</p>
+                <p id="jokeType" class="joke-type">Ready to laugh?</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-group">
+                <button id="getJokeBtn" class="btn btn-primary">
+                    <span>🎲</span> Get Joke
+                </button>
+                <button id="shareBtn" class="btn btn-secondary">
+                    <span>📤</span> Share
+                </button>
+                <button id="copyBtn" class="btn btn-secondary">
+                    <span>📋</span> Copy
+                </button>
+            </div>
+
+            <!-- Joke Counter -->
+            <div class="counter-section">
+                <div class="counter-label">Total Jokes Generated 🎭</div>
+                <div id="counter">0</div>
+            </div>
+        </div>
+
+        <!-- Notification -->
+        <div id="notification" class="notification"></div>
+    </div>
+
+    <!-- Script -->
+    <script src="joke-script.js"></script>
+</body>
+</html>
